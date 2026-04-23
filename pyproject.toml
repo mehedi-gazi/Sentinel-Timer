@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# importlib mode avoids the stdlib `import code` collision
+# with our CircuitPython entry-point code.py
+import_mode = "importlib"
+# Disable the debugging plugin so pdb is never imported at
+# module level — prevents code.py shadowing stdlib `code`.
+addopts = ["-p", "no:debugging"]

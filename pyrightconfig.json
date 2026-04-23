@@ -1,0 +1,26 @@
+{
+    "reportMissingModuleSource": "none",
+    "reportMissingImports": "warning",
+    "reportGeneralTypeIssues": "warning",
+    "reportOptionalMemberAccess": "none",
+    "reportArgumentType": "none",
+    "typeCheckingMode": "basic",
+    "pythonVersion": "3.12",
+    "exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        "companion",
+        "companion/**"
+    ],
+    "extraPaths": [
+        "lib",
+        "stubs"
+    ],
+    "stubPath": "stubs",
+    "executionEnvironments": [
+        {
+            "root": ".",
+            "extraPaths": ["lib", "stubs"]
+        }
+    ]
+}

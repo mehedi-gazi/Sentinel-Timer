@@ -1,0 +1,19 @@
+{
+    "python.languageServer": "Pylance",
+    "files.associations": {
+        "*.py": "python",
+        "boot.py": "python",
+        "code.py": "python"
+    },
+    "circuitpythonsync.cpbaseversion": "10",
+    "circuitpythonsync.cpfullversion": "10.1.3",
+    "circuitpythonsync.curlibtag": "20260305",
+    "circuitpythonsync.drivepath": "D:",
+    "circuitpythonsync.cpboardname": "espressif_esp32s3_devkitc_1_n8",
+    "circuitpythonsync.doNotShowWelcome": true,
+    "python.analysis.extraPaths": [
+        "c:\\Users\\mehedi-gazi\\AppData\\Roaming\\Code\\User\\globalStorage\\padgettholdings.circuitpythonsync\\stubs\\circuitpython_stubs-10.1.3\\board_definitions\\espressif_esp32s3_devkitc_1_n8",
+        "c:\\Users\\mehedi-gazi\\Desktop\\Y4-S2\\668\\Sentinel-Timer\\libArchive\\libstubs",
+        "c:\\Users\\mehedi-gazi\\AppData\\Roaming\\Code\\User\\globalStorage\\padgettholdings.circuitpythonsync\\stubs\\circuitpython_stubs-10.1.3"
+    ]
+}

@@ -1,0 +1,3 @@
+"""Type stub for CircuitPython storage module."""
+
+def remount(path: str, *, readonly: bool = True) -> None: ...
